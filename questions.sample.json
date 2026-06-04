@@ -1,18 +1,40 @@
 {
+  "settings": {
+    "musicFile": "",
+    "soundTheme": "classic",
+    "musicVolume": 0.35,
+    "sfxVolume": 0.8
+  },
   "quizzes": [
     {
       "quizId": "math-uts-01",
       "title": "UTS Matematika Kelas 1",
       "subject": "Matematika",
       "grade": "Kelas 1",
-      "isActive": true
+      "isActive": true,
+      "thumbnail": "🧮",
+      "accent": "#ffd166",
+      "description": "Bilangan, operasi hitung, dan pengukuran."
     },
     {
-      "quizId": "science-demo-01",
-      "title": "Demo IPA",
+      "quizId": "ipa-demo-01",
+      "title": "Kuis IPA Tumbuhan",
       "subject": "IPA",
       "grade": "Kelas 1",
-      "isActive": true
+      "isActive": true,
+      "thumbnail": "🌱",
+      "accent": "#39d98a",
+      "description": "Mengenal bagian tumbuhan."
+    },
+    {
+      "quizId": "indo-demo-01",
+      "title": "Demo Bahasa Indonesia",
+      "subject": "Bahasa Indonesia",
+      "grade": "Kelas 1",
+      "isActive": true,
+      "thumbnail": "📚",
+      "accent": "#a78bfa",
+      "description": "Membaca dan memahami kalimat."
     }
   ],
   "questions": [
@@ -30,374 +52,10 @@
       "answer": "3",
       "time": 60,
       "image": "",
-      "explanation": ""
+      "explanation": "Bilangan setelah 15 adalah 16."
     },
     {
-      "quizId": "math-uts-01",
-      "subject": "Matematika",
-      "grade": "Kelas 1",
-      "question": "Urutan bilangan dari yang terkecil adalah...",
-      "type": "multiple",
-      "options": [
-        "12, 15, 18",
-        "18, 15, 12",
-        "15, 12, 18"
-      ],
-      "answer": "1",
-      "time": 60,
-      "image": "",
-      "explanation": ""
-    },
-    {
-      "quizId": "math-uts-01",
-      "subject": "Matematika",
-      "grade": "Kelas 1",
-      "question": "Manakah urutan bilangan dari yang terbesar ke terkecil yang benar?",
-      "type": "multiple",
-      "options": [
-        "20, 18, 16",
-        "16, 18, 20",
-        "15, 17, 19"
-      ],
-      "answer": "1",
-      "time": 60,
-      "image": "",
-      "explanation": ""
-    },
-    {
-      "quizId": "math-uts-01",
-      "subject": "Matematika",
-      "grade": "Kelas 1",
-      "question": "Perhatikan bilangan berikut: 17 ... 13. Kata yang tepat untuk mengisi titik-titik tersebut adalah...",
-      "type": "multiple",
-      "options": [
-        "Lebih kecil dari (<)",
-        "Sama dengan (=)",
-        "Lebih besar dari (>)"
-      ],
-      "answer": "3",
-      "time": 60,
-      "image": "",
-      "explanation": ""
-    },
-    {
-      "quizId": "math-uts-01",
-      "subject": "Matematika",
-      "grade": "Kelas 1",
-      "question": "Bilangan yang nilainya lebih besar dari 14 tetapi lebih kecil dari 16 adalah...",
-      "type": "multiple",
-      "options": [
-        "13",
-        "15",
-        "17"
-      ],
-      "answer": "2",
-      "time": 60,
-      "image": "",
-      "explanation": ""
-    },
-    {
-      "quizId": "math-uts-01",
-      "subject": "Matematika",
-      "grade": "Kelas 1",
-      "question": "Manakah pernyataan yang benar di bawah ini?",
-      "type": "multiple",
-      "options": [
-        "12 + 4 lebih kecil dari 15",
-        "19 - 5 lebih besar dari 13",
-        "11 + 7 sama dengan 19"
-      ],
-      "answer": "2",
-      "time": 60,
-      "image": "",
-      "explanation": ""
-    },
-    {
-      "quizId": "math-uts-01",
-      "subject": "Matematika",
-      "grade": "Kelas 1",
-      "question": "Hasil dari 12 + 5 adalah...",
-      "type": "multiple",
-      "options": [
-        "17",
-        "18",
-        "19"
-      ],
-      "answer": "1",
-      "time": 60,
-      "image": "",
-      "explanation": ""
-    },
-    {
-      "quizId": "math-uts-01",
-      "subject": "Matematika",
-      "grade": "Kelas 1",
-      "question": "Hasil dari 18 - 6 adalah...",
-      "type": "multiple",
-      "options": [
-        "11",
-        "12",
-        "13"
-      ],
-      "answer": "2",
-      "time": 60,
-      "image": "",
-      "explanation": ""
-    },
-    {
-      "quizId": "math-uts-01",
-      "subject": "Matematika",
-      "grade": "Kelas 1",
-      "question": "Jika 18 - ... = 11, maka angka yang tepat untuk mengisi titik-titik adalah...",
-      "type": "multiple",
-      "options": [
-        "7",
-        "8",
-        "9"
-      ],
-      "answer": "1",
-      "time": 60,
-      "image": "",
-      "explanation": ""
-    },
-    {
-      "quizId": "math-uts-01",
-      "subject": "Matematika",
-      "grade": "Kelas 1",
-      "question": "Ibu membeli 12 butir telur, lalu membeli lagi 4 butir. Berapa jumlah telur Ibu sekarang?",
-      "type": "multiple",
-      "options": [
-        "14 butir",
-        "15 butir",
-        "16 butir"
-      ],
-      "answer": "3",
-      "time": 60,
-      "image": "",
-      "explanation": ""
-    },
-    {
-      "quizId": "math-uts-01",
-      "subject": "Matematika",
-      "grade": "Kelas 1",
-      "question": "Di atas meja ada 19 buku. Sebanyak 8 buku dipindahkan ke rak. Berapa buku yang masih ada di meja?",
-      "type": "multiple",
-      "options": [
-        "9 buku",
-        "10 buku",
-        "11 buku"
-      ],
-      "answer": "3",
-      "time": 60,
-      "image": "",
-      "explanation": ""
-    },
-    {
-      "quizId": "math-uts-01",
-      "subject": "Matematika",
-      "grade": "Kelas 1",
-      "question": "Perhatikan gambar berikut. Pohon C ....... dengan pohon D.",
-      "type": "multiple",
-      "options": [
-        "lebih pendek",
-        "lebih panjang",
-        "sama tinggi"
-      ],
-      "answer": "3",
-      "time": 60,
-      "image": "",
-      "explanation": ""
-    },
-    {
-      "quizId": "math-uts-01",
-      "subject": "Matematika",
-      "grade": "Kelas 1",
-      "question": "Perhatikan gambar berikut. Benda yang paling tinggi pada gambar di atas adalah ...",
-      "type": "multiple",
-      "options": [
-        "Lemari",
-        "Meja belajar",
-        "Kursi"
-      ],
-      "answer": "1",
-      "time": 60,
-      "image": "",
-      "explanation": ""
-    },
-    {
-      "quizId": "math-uts-01",
-      "subject": "Matematika",
-      "grade": "Kelas 1",
-      "question": "Perhatikan gambar berikut. Rumah siapakah yang paling dekat dengan sekolah ....",
-      "type": "multiple",
-      "options": [
-        "Rafa",
-        "Juna",
-        "Rafa dan Juna"
-      ],
-      "answer": "1",
-      "time": 60,
-      "image": "",
-      "explanation": ""
-    },
-    {
-      "quizId": "math-uts-01",
-      "subject": "Matematika",
-      "grade": "Kelas 1",
-      "question": "Perhatikan gambar berikut. Nama satuan tidak baku pada gambar di samping adalah ...",
-      "type": "multiple",
-      "options": [
-        "Jengkal",
-        "Depa",
-        "Langkah"
-      ],
-      "answer": "1",
-      "time": 60,
-      "image": "",
-      "explanation": ""
-    },
-    {
-      "quizId": "math-uts-01",
-      "subject": "Matematika",
-      "grade": "Kelas 1",
-      "question": "Perhatikan gambar berikut. Panjang buku pada gambar adalah ... korek api.",
-      "type": "multiple",
-      "options": [
-        "3",
-        "4",
-        "7"
-      ],
-      "answer": "2",
-      "time": 60,
-      "image": "",
-      "explanation": ""
-    },
-    {
-      "quizId": "math-uts-01",
-      "subject": "Matematika",
-      "grade": "Kelas 1",
-      "question": "Perhatikan gambar berikut. Urutan benda dari yang paling panjang adalah ...",
-      "type": "multiple",
-      "options": [
-        "Gunting, tempat pensil, penggaris",
-        "Penggaris, gunting, tempat pensil",
-        "penggaris, tempat pensil, gunting"
-      ],
-      "answer": "3",
-      "time": 60,
-      "image": "",
-      "explanation": ""
-    },
-    {
-      "quizId": "math-uts-01",
-      "subject": "Matematika",
-      "grade": "Kelas 1",
-      "question": "Perhatikan gambar berikut. Satuan tidak baku yang ditunjukkan oleh anak tersebut adalah ...",
-      "type": "multiple",
-      "options": [
-        "Jengkal",
-        "Hasta",
-        "Depa"
-      ],
-      "answer": "3",
-      "time": 60,
-      "image": "",
-      "explanation": ""
-    },
-    {
-      "quizId": "math-uts-01",
-      "subject": "Matematika",
-      "grade": "Kelas 1",
-      "question": "Perhatikan gambar berikut. Pernyataan yang benar berdasarkan tinggi hewan tersebut adalah...",
-      "type": "multiple",
-      "options": [
-        "Gajah lebih tinggi dari jerapah",
-        "Kelinci paling rendah",
-        "Jerapah lebih rendah dari gajah"
-      ],
-      "answer": "2",
-      "time": 60,
-      "image": "",
-      "explanation": ""
-    },
-    {
-      "quizId": "math-uts-01",
-      "subject": "Matematika",
-      "grade": "Kelas 1",
-      "question": "Rayan ingin mengukur panjang 5 keramik lantai kelas. Satuan tidak baku yang paling tepat dan cepat digunakan adalah...",
-      "type": "multiple",
-      "options": [
-        "hasta",
-        "Depa (rentangan tangan)",
-        "langkah kaki"
-      ],
-      "answer": "3",
-      "time": 60,
-      "image": "",
-      "explanation": ""
-    },
-    {
-      "quizId": "math-uts-01",
-      "subject": "Matematika",
-      "grade": "Kelas 1",
-      "question": "Urutkan bilangan-bilangan berikut dari yang terkecil: 14, 12, 13.",
-      "type": "text",
-      "options": [],
-      "answer": "12, 13, 14",
-      "time": 120,
-      "image": "",
-      "explanation": ""
-    },
-    {
-      "quizId": "math-uts-01",
-      "subject": "Matematika",
-      "grade": "Kelas 1",
-      "question": "Sebuah toko memiliki 18 kotak susu. Pagi ini terjual 7 kotak. Berapa banyak kotak susu di toko itu sekarang?",
-      "type": "text",
-      "options": [],
-      "answer": "11",
-      "time": 120,
-      "image": "",
-      "explanation": ""
-    },
-    {
-      "quizId": "math-uts-01",
-      "subject": "Matematika",
-      "grade": "Kelas 1",
-      "question": "Budi memiliki 13 pensil. Pensil Andi 4 lebih banyak dari pensil Budi. Berapa jumlah pensil Andi?",
-      "type": "text",
-      "options": [],
-      "answer": "17",
-      "time": 120,
-      "image": "",
-      "explanation": ""
-    },
-    {
-      "quizId": "math-uts-01",
-      "subject": "Matematika",
-      "grade": "Kelas 1",
-      "question": "Perhatikan gambar berikut. Urutan benda dari yang paling tinggi adalah ... (Benda: Vas, Sapu, Payung)",
-      "type": "text",
-      "options": [],
-      "answer": "Sapu, Payung, Vas",
-      "time": 120,
-      "image": "",
-      "explanation": ""
-    },
-    {
-      "quizId": "math-uts-01",
-      "subject": "Matematika",
-      "grade": "Kelas 1",
-      "question": "Rumah Fatimah ke sekolah berjarak 15 langkah. Rumah Kinan ke sekolah berjarak 20 langkah. Rumah yang letaknya lebih jauh dengan sekolah adalah rumah...",
-      "type": "text",
-      "options": [],
-      "answer": "Kinan",
-      "time": 120,
-      "image": "",
-      "explanation": ""
-    },
-    {
-      "quizId": "science-demo-01",
+      "quizId": "ipa-demo-01",
       "subject": "IPA",
       "grade": "Kelas 1",
       "question": "Bagian tumbuhan yang biasanya berada di dalam tanah adalah...",
@@ -411,6 +69,22 @@
       "time": 45,
       "image": "",
       "explanation": "Akar biasanya berada di dalam tanah."
+    },
+    {
+      "quizId": "indo-demo-01",
+      "subject": "Bahasa Indonesia",
+      "grade": "Kelas 1",
+      "question": "Kata yang tepat untuk melengkapi kalimat 'Aku ... buku' adalah...",
+      "type": "multiple",
+      "options": [
+        "membaca",
+        "meminum",
+        "berlari"
+      ],
+      "answer": "1",
+      "time": 45,
+      "image": "",
+      "explanation": "Buku dibaca."
     }
   ]
 }

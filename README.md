@@ -1,31 +1,26 @@
-# Hero Quiz Arena V2
+# Hero Quiz Arena V3.1 - Audio Custom dari GitHub + Tema Suara + Volume Admin
 
-Versi V2: multi jenis kuis + multi mata pelajaran + dashboard admin + live leaderboard.
+## Fitur Baru V3.1
+- Bisa memakai musik sendiri dari folder GitHub, contoh: `assets/audio/hero-theme.mp3`.
+- Dashboard admin memiliki input path file musik.
+- Pilihan tema suara: `classic`, `arcade`, `space`, `soft`.
+- Slider volume musik dan volume efek suara.
+- Pengaturan audio tersimpan ke sheet `Settings` melalui Apps Script.
+- Jika `musicFile` kosong atau gagal diputar, aplikasi otomatis memakai musik generator Web Audio API.
 
-## Fitur Baru
-- Pilihan kuis/mata pelajaran di halaman peserta.
-- Dashboard admin di tab terpisah.
-- Leaderboard live dari Google Sheet.
-- Statistik total peserta, rata-rata, skor tertinggi.
-- Export leaderboard ke CSV.
-- Support format Excel lama dan format V2.
+## Cara Menambahkan Musik Sendiri
+1. Di repository GitHub, buat folder: `assets/audio/`.
+2. Upload file audio milik Bapak, misalnya: `hero-theme.mp3`.
+3. Buka aplikasi > tab Admin.
+4. Isi File musik: `assets/audio/hero-theme.mp3`.
+5. Pilih tema suara dan atur volume.
+6. Klik `Simpan Pengaturan Audio`.
 
-## Sheet yang disarankan
-### Sheet `Quizzes`
-Header: `quizId | title | subject | grade | isActive`
+Catatan: gunakan audio yang Bapak punya hak pakainya atau audio bebas royalti.
 
-Contoh: `math-uts-01 | UTS Matematika Kelas 1 | Matematika | Kelas 1 | TRUE`
-
-### Sheet `Questions` Format V2
-Header: `quizId | subject | grade | question | type | option1 | option2 | option3 | option4 | option5 | answer | time | image | explanation`
-
-Untuk pilihan ganda, `answer` berisi nomor opsi: `1`, `2`, `3`, dst. Untuk jawaban singkat, `type` bisa `text` dan `answer` berisi teks kunci.
-
-## Deploy
-1. Paste `Code.gs` ke Apps Script dari Google Sheet.
-2. Deploy sebagai Web App, akses Anyone.
-3. Copy URL GAS.
-4. Paste URL ke `script.js` pada konstanta `GAS_API_URL`.
-5. Upload frontend ke GitHub Pages.
-
-Sample berisi 25 soal Matematika dari Excel dan 1 soal demo IPA.
+## Cara Deploy
+1. Paste `Code.gs` ke Apps Script.
+2. Klik menu `Hero Quiz Arena > Setup Spreadsheet`.
+3. Deploy sebagai Web App, akses Anyone.
+4. Copy URL Web App ke `script.js` pada `GAS_API_URL`.
+5. Upload semua file ke GitHub Pages, termasuk folder `assets/audio`.
